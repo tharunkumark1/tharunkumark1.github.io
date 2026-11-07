@@ -133,6 +133,7 @@ AI/accelerator cards, NPU and AI accelerator microarchitecture, Transformers, LL
 
 | Certification | Provider | Date |
 | :--- | :--- | ---: |
+| Introduction to Large Language Models (LLMs) | NPTEL | Oct 2026 |
 | GPU Architectures and Programming | NPTEL (Topper) | May 2022 |
 | Multi-Core Computer Architecture — Storage and Interconnects | NPTEL (Elite Gold) | Oct 2022 |
 | Operating System Fundamentals | NPTEL (Topper) | Nov 2021 |

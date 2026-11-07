@@ -52,6 +52,7 @@ profile:
     - "Performance modeling"
     - "Performance analysis"
   has_credential:
+    - name: "Introduction to Large Language Models (LLMs) (NPTEL)"
     - name: "GPU Architectures and Programming (NPTEL)"
     - name: "Multi-Core Computer Architecture (NPTEL)"
     - name: "Operating System Fundamentals (NPTEL)"
