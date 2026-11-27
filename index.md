@@ -152,6 +152,11 @@ AI/accelerator cards, NPU and AI accelerator microarchitecture, Transformers, LL
 
 **B.Tech in Electronics & Communication Engineering** &nbsp;·&nbsp; NIT Warangal, (2012 – 2016) &nbsp;·&nbsp; CGPA 8.94 &nbsp;·&nbsp; Consistent Institute Merit Scholar
 
+## Labs & Experiments
+
+- [QEMU PCIe Endpoint Lab](https://github.com/tharunkumark1/qemu_pcie_ep_experiments) —
+  PCIe endpoint emulation, Linux driver, DMA, IOMMU/SMMUv3, x86 and ARM64.
+
 ## Contact
 
 <div class="contact-grid">
